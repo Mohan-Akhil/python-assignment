@@ -1,0 +1,101 @@
+# ==========================================
+# Flipkart Product Information System
+# With Example Inputs and Outputs (Answers)
+# ==========================================
+
+# -------- Task 1: Taking Product Details --------
+
+# Input: Enter Product ID: 50231
+product_id = int(input("Enter Product ID: "))
+
+# Input: Enter Product Name: Apple iPhone 14
+product_name = input("Enter Product Name: ")
+
+# Input: Enter Price: 69999.00
+price = float(input("Enter Price: "))
+
+# Input: Enter Categories (comma-separated): Electronics, Mobile, Smartphones
+categories_input = input("Enter Categories (comma-separated): ")
+categories = [c.strip() for c in categories_input.split(",")]
+
+# Input: Enter Available Stock: 120
+# Input: Enter Sold Stock: 80
+available_stock = int(input("Enter Available Stock: "))
+sold_stock = int(input("Enter Sold Stock: "))
+stock_details = (available_stock, sold_stock)
+
+# Input: Enter Discount Percentage: 10.0
+discount_percentage = float(input("Enter Discount Percentage: "))
+
+# Input: Enter Product Features (comma-separated): 5G, Face ID, OLED Display, iOS
+features_input = input("Enter Product Features (comma-separated): ")
+product_features = set(f.strip() for f in features_input.split(","))
+
+# Input: Enter Supplier Name: Flipkart Retail Pvt Ltd
+# Input: Enter Supplier Contact Number: 18002089898
+# Input: Enter Supplier Location: Bengaluru
+supplier_name = input("Enter Supplier Name: ")
+supplier_contact = input("Enter Supplier Contact Number: ")
+supplier_location = input("Enter Supplier Location: ")
+
+supplier_details = {
+    "name": supplier_name,
+    "contact": supplier_contact,
+    "location": supplier_location
+}
+
+# -------- Task 2: Displaying Product Details --------
+
+print("\n--- Flipkart Product Information ---\n")
+
+# 1. Using Comma Separation (sep=',')
+print("Product ID, Name, Price:", product_id, product_name, price, sep=", ")
+
+# Output:
+# Product ID, Name, Price: 50231, Apple iPhone 14, 69999.0
+
+
+# 2. Using Percentage Formatting (% operator)
+print("Product Discount: %.2f%%" % discount_percentage)
+
+# Output:
+# Product Discount: 10.00%
+
+
+# 3. Using f-strings
+print(f"\nProduct Name: {product_name}")
+print(f"Price: ₹{price:.2f}")
+print(f"Discount: {discount_percentage}%")
+print(f"Stock Available: {stock_details[0]} units")
+
+# Output:
+# Product Name: Apple iPhone 14
+# Price: ₹69999.00
+# Discount: 10.0%
+# Stock Available: 120 units
+
+
+# 4. Using .format() method
+print("\nSupplier Details: Name - {}, Contact - {}, Location - {}".format(
+    supplier_details["name"],
+    supplier_details["contact"],
+    supplier_details["location"]
+))
+
+# Output:
+# Supplier Details: Name - Flipkart Retail Pvt Ltd, Contact - 18002089898, Location - Bengaluru
+
+
+# -------- Additional Data Display --------
+
+print("\nCategories:", categories)
+# Output:
+# Categories: ['Electronics', 'Mobile', 'Smartphones']
+
+print("Product Features:", product_features)
+# Output:
+# Product Features: {'5G', 'Face ID', 'OLED Display', 'iOS'}
+
+print("Stock Details (Available, Sold):", stock_details)
+# Output:
+# Stock Details (Available, Sold): (120, 80)
