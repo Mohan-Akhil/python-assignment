@@ -86,16 +86,3 @@ print("\nSupplier Details: Name - {}, Contact - {}, Location - {}".format(
 # Supplier Details: Name - Flipkart Retail Pvt Ltd, Contact - 18002089898, Location - Bengaluru
 
 
-# -------- Additional Data Display --------
-
-print("\nCategories:", categories)
-# Output:
-# Categories: ['Electronics', 'Mobile', 'Smartphones']
-
-print("Product Features:", product_features)
-# Output:
-# Product Features: {'5G', 'Face ID', 'OLED Display', 'iOS'}
-
-print("Stock Details (Available, Sold):", stock_details)
-# Output:
-# Stock Details (Available, Sold): (120, 80)
